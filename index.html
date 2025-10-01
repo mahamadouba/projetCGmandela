@@ -1,0 +1,72 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CliniGest — Mandela</title>
+  <style>
+    :root{--accent:#0b6;--bg:#ffffff;--text:#111}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;margin:0;color:var(--text);background:var(--bg);line-height:1.5}
+    header{background:linear-gradient(90deg,#0b6a4d, #083);color:white;padding:2rem 1rem}
+    .container{max-width:980px;margin:0 auto;padding:1rem}
+    h1{margin:0 0 .25rem;font-size:1.5rem}
+    p.lead{margin:.25rem 0 1rem;opacity:.95}
+    .grid{display:grid;gap:1rem;grid-template-columns:1fr}
+    .card{border:1px solid #e6e6e6;padding:1rem;border-radius:10px;background:#fff}
+    .cta{display:inline-block;margin-top:.5rem;padding:.6rem 1rem;border-radius:8px;background:var(--accent);color:#003;font-weight:600;text-decoration:none}
+    footer{padding:1rem;text-align:center;font-size:.9rem;color:#666}
+    @media (min-width:700px){
+      .grid{grid-template-columns:repeat(3,1fr)}
+      h1{font-size:1.8rem}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>CliniGest — Mandela</h1>
+      <p class="lead">Assistant IA pour la gestion et la sécurité des soins en gynéco‑obstétrique.</p>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <section style="margin-top:1rem">
+      <div class="card">
+        <h2>Le problème</h2>
+        <p>Charge administrative élevée, suivi prénatal incomplet, détection tardive des risques obstétricaux.</p>
+      </div>
+    </section>
+
+    <section style="margin-top:1rem">
+      <div class="grid">
+        <div class="card">
+          <h3>La solution IA</h3>
+          <p>Modèles de risque, chatbot de triage, rappels automatisés et OCR pour rapports médicaux.</p>
+        </div>
+        <div class="card">
+          <h3>Cibles</h3>
+          <p>Clinique, professionnels de santé et patientes.</p>
+        </div>
+        <div class="card">
+          <h3>Impact attendu</h3>
+          <p>Réduction des complications, gain de temps administratif, meilleur suivi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:1rem">
+      <div class="card">
+        <h2>Contact & Déploiement</h2>
+        <p>Prototype disponible. Pilote recommandé dans 2–3 cliniques pour validation clinique.</p>
+        <a class="cta" href="mailto:contact@clingest.example">Contactez‑nous</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © CliniGest — Mandela
+  </footer>
+</body>
+</html>
